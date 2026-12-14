@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[2324],{402324(e){e.exports=["OK"]}}]);

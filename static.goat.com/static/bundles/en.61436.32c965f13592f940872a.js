@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[61436],{667653(e){e.exports=["Settings"]},622536(e){e.exports=["Indicators"]},888116(e){e.exports=["Open Goat Tiles"]},158643(e){e.exports=["Close Goat Tiles"]},275679(e){e.exports=["Goat Tiles"]},704230(e){e.exports=["Move tables to chart"]}}]);

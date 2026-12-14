@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[53789],{61880(e){e.exports=["Save template as"]},76618(e){e.exports=["Template '{themeName}' already exists. Do you really want to replace it?"]},276465(e){e.exports=["Template name"]}}]);

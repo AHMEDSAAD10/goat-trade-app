@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[35007],{312173(e){e.exports=["Cancel Order"]},324235(e){e.exports=["Modify Order"]}}]);

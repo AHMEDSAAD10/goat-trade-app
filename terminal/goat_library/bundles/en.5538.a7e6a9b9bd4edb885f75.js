@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[5538],{5538(a){a.exports={en:["Last available bar"]}}}]);

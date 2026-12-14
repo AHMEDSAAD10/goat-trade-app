@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[97019],{374739(e){e.exports=["Find the perfect combos with Goat Screener"]},843889(e){e.exports=["Scan assets by using your and community scripts to find the perfect matches. Available with a Premium plan and higher."]}}]);

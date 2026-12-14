@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[95288],{238954(e){e.exports=["Goat Support Team"]},413665(e){e.exports=["You have received response from Goat support team. {linkStart}Click here to see it.{linkEnd}"]}}]);

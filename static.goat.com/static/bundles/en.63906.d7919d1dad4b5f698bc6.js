@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[63906],{159158(e){e.exports=["Goat Editor"]},743563(e){e.exports=["Cancel"]},914073(e){e.exports=["Move editor to split-view"]},114073(e){e.exports=["Split the view?"]},497379(e){e.exports=["To access the Goat logs panel, move the editor overlay first. This keeps your workspace clean and easy to navigate."]}}]);

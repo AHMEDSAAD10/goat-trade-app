@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[83083],{405464(e){e.exports=["Contract expiration"]}}]);

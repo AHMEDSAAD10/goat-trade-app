@@ -1,0 +1,44 @@
+# GitNexus scope: index the mirror's own code, not captured vendor trees.
+# Mirrored Goat hosts, generated build output, runtime state, scratch.
+
+static.goat.com/
+terminal/
+static/
+www.goat.com/
+www.googletagmanager.com/
+_DataURI/
+goat-user-uploads.b-cdn.net/
+scanner.goat.com/
+scanner-backend.goat.com/
+screener-facade.goat.com/
+screener-storage.goat.com/
+economic-calendar.goat.com/
+news-mediator.goat.com/
+pricealerts.goat.com/
+s3.goat.com/
+s3-symbol-logo.goat.com/
+charts-storage.goat.com/
+crud-storage.goat.com/
+goat-facade.goat.com/
+snowplow-pixel.goat.com/
+data.goat.com/
+wss---data.goat.com/
+wss---pushstream.goat.com/
+wasm---wasm/
+data/
+goat-build/
+goats-build/
+.gitnexus/
+
+# generated / scratch (not hand-written code)
+app-local/goat/
+app-local/goats/goats.min.browser.js
+app-local/goats/registry.json
+tmp-*
+_probe*
+*.log
+*.mp4
+*.jpg
+*.tgz
+layout-store.json
+layout-store.backup.json

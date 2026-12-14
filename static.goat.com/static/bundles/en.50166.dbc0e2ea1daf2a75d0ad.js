@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[50166],{450166(e){e.exports=["Forecast for {symbol}"]}}]);

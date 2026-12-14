@@ -1,0 +1,59 @@
+serving C:\Users\Trading\Documents\Default Project\_captures\goat-app-mirror-dataonly
+http://127.0.0.1:8288/chart/j3mUKCaZ/
+chart template saved: smoke template (69 bytes)
+chart template removed: smoke template
+chart template saved: UI template test (14056 bytes)
+chart template removed: UI template test
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 5) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134729
+chart template saved: 5 (14056 bytes)
+patched /static.goat.com/static/bundles/69484.110f852d001a66c58730.js -> feature-flags-always-enabled
+patched /static.goat.com/static/bundles/86444.18e5c6db757047d792bf.js -> feature-off:disable_save_settings, hint-settings-persist x1, openwall-paywall x1
+patched /static.goat.com/static/bundles/19492.8214540a146138816355.js -> mkt-ga-off, mkt-adwords-off, mkt-cm360-off, mkt-createImage-noop
+patched /static.goat.com/static/bundles/66286.3c6705775eb66579737c.js -> chartapi-entitlements-unlimited
+patched /static.goat.com/static/bundles/61172.0b89c0761f5962eab8b2.js -> regwall-opener-transparent x1
+patched /static.goat.com/static/bundles/72862.ac83b7f7ffbb08825ea8.js -> google-signin-local, feature-off:change_password_suggestion_popup, paid-account-check-off
+patched /static.goat.com/static/bundles/85084.d59db927d1e508580372.js -> watchlist-backend-repository
+patched /static.goat.com/static/bundles/97490.f361bf0281864fb750a6.js -> paywall-noop x1
+patched /static.goat.com/static/bundles/19553.5fdf7d5f625875bbd025.js -> study-counter-gate-pass, study-error-behaviour-none, study-error-dicts-no-2, study-error-dicts-no-3, study-error-dicts-no-4
+patched /static.goat.com/static/bundles/26958.2361e38c28ae6e3e17dc.js -> featurecheck-true x1
+patched /static.goat.com/static/bundles/59942.8d4eb992522715b94068.js -> user-scripts-ungated
+patched /static.goat.com/static/bundles/29098.e14be9b816e96bff2204.js -> feature-off:enable_declaration_popup_on_load, custom-interval-add x1, skip-screener-panel-restore
+patched /static.goat.com/static/bundles/init-global-alerts-hotkeys.60ed90e880891788406c.js -> regwall-opener-transparent x1
+patched /static.goat.com/static/bundles/50982.9cfc510385f7fe2a61e1.js -> paywall-noop x1
+patched /static.goat.com/static/bundles/6846.32d5d5aa7037855f8563.js -> watchlist-hard-cap, multiflag-colors x1, flag-recents+unflag-deleted x2, clear-all-deleted
+patched /static.goat.com/static/bundles/48813.6849a7d3ec70cfb11c9d.js -> remove-symbols-deleted
+patched /static.goat.com/static/bundles/symbol-list-service.5b19c33c6b572cafc720.js -> featurecheck-true x1, regwall-opener-transparent x1, multiple-watchlists, paywall-noop x1
+patched /static.goat.com/static/bundles/end-of-series-banner.cc4a1a857c33e27b0d67.js -> end-of-series-banner-hidden, end-of-series-banner-dom-hidden
+patched /static.goat.com/static/bundles/19433.0c9ef7b9865459ce2710.js -> featurecheck-true x1
+patched /static.goat.com/static/bundles/11651.93788ccd61f3c04f0ee3.js -> multiple-watchlists
+patched /static.goat.com/static/bundles/58681.669e889b63e8f2cc5314.js -> watchlist-row-unlock
+patched /static.goat.com/static/bundles/watchlist-widget.4afdb90551df1fa1042e.js -> panel-lists-colored
+patched /static.goat.com/static/bundles/full-toolset.2075b30efe852fb18685.js -> scanner-host-local
+patched /static.goat.com/static/bundles/85841.776538da6aacd4da3a06.js -> scanner-host-local
+patched /static.goat.com/static/bundles/65461.8c8b415a0dd45293d296.js -> sidebar-menu-entries-removed x7
+patched /static.goat.com/static/bundles/24962.43d13c495bea21b90569.js -> feature-off:goat_free_saved_scripts_limit
+patched /static.goat.com/static/bundles/36446.9df33af041a03c469dca.js -> scanner-host-local
+patched /static.goat.com/static/bundles/42464.0456746c0e3a250cfe43.js -> multiple-watchlists
+patched /static.goat.com/static/bundles/31312.468667d0cff1e00b45f1.js -> symbol-search-proxy
+patched /static.goat.com/static/bundles/11542.b8fa37754643c626d0e1.js -> paywall-noop x1
+patched /static.goat.com/static/bundles/symbol-search-dialog.a538cb7b56c92aba2411.js -> regwall-opener-transparent x1
+patched /static.goat.com/static/bundles/28271.3750f09e7f9324de2eca.js -> scanner-host-local
+patched /static.goat.com/static/bundles/alerts-action-creators.0a3ad3117d491d2da08f.js -> regwall-opener-transparent x1
+patched /static.goat.com/static/bundles/alerts-external-services.19711568d5fcb73538b1.js -> featurecheck-true x1, paywall-noop x1, custom-interval-add x1
+patched /static.goat.com/static/bundles/chart-events-service.788f9a98829b3a0d29ec.js -> chart-events-url-base
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 5) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134729
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 5) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134729
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 5) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134777
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 5) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134714
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 60) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134729
+patched /static.goat.com/static/bundles/simple-dialog.8a51e92794d494e15618.js -> feature-off:disable_save_settings, hint-settings-persist x1
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 60) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,content,autoSave] map=null content=134728
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 60) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134891
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 60) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134729
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 60) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,content,autoSave] map=null content=134730
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 60) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,content,autoSave] map=null content=134729
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 60) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134892
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 60) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,content,autoSave] map=null content=134892
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 60) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134892
+layout saved: j3mUKCaZ (us30 copy, OANDA:XAUUSD 1) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134891
+layout saved: j3mUKCaZ (us30 copy, BINANCE:BTCUSDT 1) fields=[image_url,resolution,symbol_type,exchange,listed_exchange,symbol,short_name,legs,name,description,is_realtime,study_meta_info_map,content,autoSave] map=5342 content=134915

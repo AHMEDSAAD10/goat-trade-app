@@ -1,0 +1,589 @@
+﻿# Goat study-name dictionary (572 locale strings)
+
+Source: static.goat.com/static/bundles/en.12559.e61dfd582c7e6e874d53.js
+These are every UI label, not distinct computable studies. Duplicates/aliases included.
+
+## Candlestick patterns  (47)
+- Abandoned Baby - Bearish
+- Abandoned Baby - Bullish
+- Bearish Flag Chart Pattern
+- Bearish Pennant Chart Pattern
+- Bullish Flag Chart Pattern
+- Bullish Pennant Chart Pattern
+- Dark Cloud Cover - Bearish
+- Doji Star - Bearish
+- Doji Star - Bullish
+- Downside Tasuki Gap - Bearish
+- Dragonfly Doji - Bullish
+- Engulfing - Bearish
+- Engulfing - Bullish
+- Evening Doji Star - Bearish
+- Evening Star - Bearish
+- Falling Three Methods - Bearish
+- Falling Window - Bearish
+- Gravestone Doji - Bearish
+- Hammer - Bullish
+- Hanging Man - Bearish
+- Harami - Bearish
+- Harami - Bullish
+- Harami Cross - Bearish
+- Harami Cross - Bullish
+- Inverted Hammer - Bullish
+- Kicking - Bearish
+- Kicking - Bullish
+- Long Lower Shadow - Bullish
+- Long Upper Shadow - Bearish
+- Marubozu Black - Bearish
+- Marubozu White - Bullish
+- Morning Doji Star - Bullish
+- Morning Star - Bullish
+- On Neck - Bearish
+- Piercing - Bullish
+- Rising Three Methods - Bullish
+- Rising Window - Bullish
+- Shooting Star - Bearish
+- Spinning Top Black
+- Spinning Top White
+- Three Black Crows - Bearish
+- Three White Soldiers - Bullish
+- Tri-Star - Bearish
+- Tri-Star - Bullish
+- Tweezer Bottom - Bullish
+- Tweezer Top - Bearish
+- Upside Tasuki Gap - Bullish
+
+## Chart patterns  (14)
+- All Chart Patterns
+- Cup and Handle Chart Pattern
+- Double Bottom Chart Pattern
+- Double Top Chart Pattern
+- Elliott Wave Chart Pattern
+- Falling Wedge Chart Pattern
+- Head and Shoulders Chart Pattern
+- Inverted Cup and Handle Chart Pattern
+- Inverted Head and Shoulders Chart Pattern
+- Rectangle Chart Pattern
+- Rising Wedge Chart Pattern
+- Triangle Chart Pattern
+- Triple Bottom Chart Pattern
+- Triple Top Chart Pattern
+
+## Strategies  (20)
+- BarUpDn Strategy
+- Bollinger Bands Strategy
+- Bollinger Bands Strategy directed
+- Consecutive Up/Down Strategy
+- Greedy Strategy
+- InSide Bar Strategy
+- Keltner Channel Strategy
+- Keltner Channels Strategy
+- MACD Strategy
+- Momentum Strategy
+- OutSide Bar Strategy
+- Parabolic SAR Strategy
+- Pivot Extension Strategy
+- Pivot Reversal Strategy
+- Price Channel Strategy
+- RSI Strategy
+- Stochastic Slow Strategy
+- Supertrend Strategy
+- Technical Ratings Strategy
+- Volty Expan Close Strategy
+
+## Volume profiles / TPO  (14)
+- Anchored Volume Profile
+- Auto Anchored Volume Profile
+- Fixed Range
+- Fixed Range Volume Profile
+- Options Volume Profile
+- Periodic Volume Profile
+- Session Time Price Opportunity
+- Session Volume Profile
+- Session Volume Profile HD
+- Time Price Opportunity
+- Visible Range
+- Visible Range Volume Profile
+- anchored volume profile
+- fixed range volume profile
+
+## Fundamentals (financial fields)  (283)
+- Accounts payable
+- Accounts receivable - trade, net
+- Accounts receivables, gross
+- Accrued payroll
+- Accumulated depreciation, total
+- Additional paid-in capital/Capital surplus
+- Advance Decline Ratio
+- Advance/Decline Ratio (Bars)
+- After tax other income/expense
+- Altman Z-score
+- Amortization of deferred charges
+- Amortization of intangibles
+- Asset turnover
+- Average basic shares outstanding
+- Bad debt / Doubtful accounts
+- Basic EPS
+- Basic earnings per share (Basic EPS)
+- Beneish M-score
+- Bid/Ask yield
+- Book value per share
+- Book value per share estimate
+- Book value per share estimate (rolling multi-period)
+- Book value per share estimate (rolling)
+- Buyback yield %
+- COGS to revenue ratio
+- CapEx per share
+- Capital and operating lease obligations
+- Capital expenditures
+- Capital expenditures - fixed assets
+- Capital expenditures - other assets
+- Capital expenditures estimate
+- Capital expenditures estimate (rolling multi-period)
+- Capital expenditures estimate (rolling)
+- Capitalized lease obligations
+- Cash & equivalents
+- Cash and short term investments
+- Cash conversion cycle
+- Cash flow from financing activities
+- Cash flow from investing activities
+- Cash flow from operating activities
+- Cash flow from operating activities estimate
+- Cash flow from operating activities estimate (rolling multi-period)
+- Cash flow from operating activities estimate (rolling)
+- Cash from financing activities
+- Cash from investing activities
+- Cash from operating activities
+- Cash per share
+- Cash to debt ratio
+- Change in accounts payable
+- Change in accounts receivable
+- Change in accrued expenses
+- Change in inventories
+- Change in other assets/liabilities
+- Change in taxes payable
+- Changes in working capital
+- Common dividends paid
+- Common equity, total
+- Common stock par/Carrying value
+- Crypto Open Interest
+- Current portion of LT debt and capital leases
+- Current ratio
+- Days inventory
+- Days payable
+- Debt to EBITDA ratio
+- Debt to assets ratio
+- Debt to equity ratio
+- Debt to revenue ratio
+- Deferred income, current
+- Deferred income, non-current
+- Deferred tax assets
+- Deferred tax liabilities
+- Deferred taxes (cash flow)
+- Deprecation and amortization
+- Depreciation & amortization (cash flow)
+- Depreciation/depletion
+- Diluted EPS
+- Diluted earnings per share (Diluted EPS)
+- Diluted net income available to common stockholders
+- Diluted shares outstanding
+- Discontinued operations
+- Dividend payout ratio %
+- Dividend yield %
+- Dividends payable
+- Dividends per share
+- Dividends per share - common stock primary issue
+- EBIT estimate
+- EBIT estimate (rolling multi-period)
+- EBIT estimate (rolling)
+- EBIT per share
+- EBITDA estimate
+- EBITDA estimate (rolling multi-period)
+- EBITDA estimate (rolling)
+- EBITDA margin %
+- EBITDA per share
+- EPS basic one year growth
+- EPS diluted one year growth
+- EPS estimates
+- Earnings per share
+- Earnings per share estimate
+- Earnings per share estimate (rolling multi-period)
+- Earnings per share estimate (rolling)
+- Earnings yield
+- Effective interest rate on debt %
+- Enterprise value
+- Enterprise value to EBIT ratio
+- Enterprise value to EBITDA ratio
+- Enterprise value to revenue ratio
+- Equity in earnings
+- Equity to assets ratio
+- F-Spread
+- Float shares outstanding
+- Free cash flow
+- Free cash flow estimate
+- Free cash flow estimate (rolling multi-period)
+- Free cash flow estimate (rolling)
+- Free cash flow margin %
+- Free cash flow per share
+- Free float
+- Fulmer H factor
+- Funds from operations
+- Goodwill (net)
+- Goodwill to assets ratio
+- Goodwill, net
+- Graham's number
+- Gross margin %
+- Gross profit to assets ratio
+- Income Tax Credits
+- Income Tax, current - foreign
+- Income tax payable
+- Income tax, current
+- Income tax, current - domestic
+- Income tax, deferred
+- Income tax, deferred - domestic
+- Income tax, deferred - foreign
+- Interest capitalized
+- Interest coverage
+- Interest expense on debt
+- Interest expense, net of interest capitalized
+- Inventories - finished goods
+- Inventories - progress payments & other
+- Inventories - raw materials
+- Inventories - work in progress
+- Inventory to revenue ratio
+- Inventory turnover
+- Issuance of long term debt
+- Issuance/retirement of debt, net
+- Issuance/retirement of long term debt
+- Issuance/retirement of other debt
+- Issuance/retirement of short term debt
+- KZ index
+- Legal claim expense
+- Liquidity ratios
+- Long term debt
+- Long term debt excl. lease liabilities
+- Long term debt to total assets ratio
+- Long term debt to total equity ratio
+- Long/Short Ratio Accounts
+- Macaulay duration
+- Market capitalization
+- Minority interest
+- Miscellaneous non-operating expense
+- Modified duration
+- Net current asset value per share
+- Net debt
+- Net income
+- Net income (cash flow)
+- Net income before discontinued operations
+- Net income estimate
+- Net income estimate (rolling multi-period)
+- Net income estimate (rolling)
+- Net income per employee
+- Net intangible assets
+- Net margin %
+- Non-cash items
+- Non-controlling/minority interest
+- Non-operating income, excl. interest expenses
+- Non-operating income, total
+- Non-operating interest income
+- Note receivable - long term
+- Notes payable
+- Number of employees
+- Number of shareholders
+- Op income
+- Open Interest
+- Operating cash flow per share
+- Operating earnings yield %
+- Operating expenses (excl. COGS)
+- Operating income
+- Operating lease liabilities
+- Operating margin %
+- Other common equity
+- Other current assets, total
+- Other current liabilities
+- Other financing cash flow items, total
+- Other investing cash flow items, total
+- Other liabilities, total
+- Other long term assets, total
+- Other non-current liabilities, total
+- Other operating expenses, total
+- Other receivables
+- Other short term debt
+- PEG ratio
+- Paid in capital
+- Per share metrics
+- Piotroski F-score
+- Preferred dividends
+- Preferred dividends paid
+- Preferred stock, carrying value
+- Prepaid expenses
+- Pretax equity in earnings
+- Pretax income
+- Price earnings ratio forward
+- Price sales ratio forward
+- Price to book ratio
+- Price to cash flow ratio
+- Price to earnings ratio
+- Price to free cash flow ratio
+- Price to sales ratio
+- Price to tangible book ratio
+- Price yield
+- Profitability ratios
+- Provision for risks & charge
+- Quality ratio
+- Quick ratio
+- Reduction of long term debt
+- Repurchase of common & preferred stock
+- Research & development to revenue ratio
+- Restructuring charge
+- Retained earnings
+- Return on assets %
+- Return on equity %
+- Return on equity adjusted to book value %
+- Return on invested capital %
+- Return on tangible assets %
+- Return on tangible equity %
+- Revenue estimates
+- Revenue one year growth
+- Revenue per employee
+- Revenue per share
+- Sale of common & preferred stock
+- Sale of fixed assets & businesses
+- Selling/general/admin expenses (total)
+- Selling/general/admin expenses, other
+- Selling/general/admin expenses, total
+- Shareholders' equity
+- Shares buyback ratio %
+- Short term debt
+- Short term debt excl. current portion of LT debt
+- Sloan ratio %
+- Solvency ratios
+- Springate score
+- Tangible book value per share
+- Tangible common equity ratio
+- Tobin's Q (approximate)
+- Total assets
+- Total cash dividends paid
+- Total common shares outstanding
+- Total current assets
+- Total current liabilities
+- Total debt
+- Total debt estimate
+- Total debt estimate (rolling multi-period)
+- Total debt estimate (rolling)
+- Total debt per share
+- Total equity
+- Total inventory
+- Total liabilities
+- Total liabilities & shareholders' equities
+- Total non-current assets
+- Total non-current liabilities
+- Total operating expenses
+- Total receivables, net
+- Total revenue
+- Total revenue estimate
+- Total revenue estimate (rolling multi-period)
+- Total revenue estimate (rolling)
+- Treasury stock - common
+- Unrealized gain/loss
+- Unusual income/expense
+- Valuation ratios
+- Working capital per share
+- Z-Spread
+- Zmijewski score
+
+## Technical indicators / aliases  (194)
+- *All Candlestick Patterns*
+- 24-hour Volume
+- 52 Week High/Low
+- Accelerator Oscillator
+- Accumulation/Distribution
+- Accumulative Swing Index
+- Advance Decline Line
+- Advance/Decline
+- Arnaud Legoux Moving Average
+- Auto Fib Extension
+- Auto Fib Retracement
+- Auto Pitchfork
+- Auto Trendlines
+- Average Daily Range
+- Average Day Range
+- Average Directional Index
+- Average Price
+- Average True Range
+- Average daily range
+- Average true range
+- Awesome Oscillator
+- Balance of Power
+- Bollinger BandWidth
+- Bollinger Bands
+- Bollinger Bands %b
+- Bollinger Bars
+- Bull Bear Power
+- Bull bear power
+- Chaikin Money Flow
+- Chaikin Oscillator
+- Chaikin Volatility
+- Chande Kroll Stop
+- Chande Momentum Oscillator
+- Chop Zone
+- Choppiness Index
+- Commodity Channel Index
+- Conditional Expressions
+- Connors RSI
+- Coppock Curve
+- Correlation - Log
+- Correlation Coefficient
+- Cost of goods
+- Cost of goods sold
+- Cumulative Volume Delta
+- Cumulative Volume Index
+- Days sales outstanding
+- Detrended Price Oscillator
+- Dilution adjustment
+- Directional Movement
+- Directional Movement Index
+- Directional movement index
+- Divergence Indicator
+- Donchian Channels
+- Double EMA
+- EMA Cross
+- Ease Of Movement
+- Ease of Movement
+- Elder Force Index
+- Elder's Force Index
+- Elders Force Index
+- Financing activities â€“ other sources
+- Financing activities â€“ other uses
+- Fisher Transform
+- Funding Rate
+- Gross profit
+- Gross property/plant/equipment
+- Guppy Multiple Moving Average
+- Historical Volatility
+- Hull Moving Average
+- Ichimoku Cloud
+- Ichimoku cloud
+- Investing activities â€“ other sources
+- Investing activities â€“ other uses
+- Investments in unconsolidated subsidiaries
+- Issuance/retirement of stock, net
+- Keltner Channels
+- Key stats
+- Klinger Oscillator
+- Know Sure Thing
+- Least Squares Moving Average
+- Linear Regression
+- Linear Regression Channel
+- Linear Regression Curve
+- Linear Regression Slope
+- Long Short Accounts %
+- Long term investments
+- MA Cross
+- MA with EMA Cross
+- MA/EMA Cross
+- Majority Rule
+- Mass Index
+- McGinley Dynamic
+- Median Price
+- Money Flow
+- Money Flow Index
+- Moon Phases
+- Moving Average
+- Moving Average Adaptive
+- Moving Average Channel
+- Moving Average Convergence Divergence
+- Moving Average Convergence/Divergence
+- Moving Average Double
+- Moving Average Exponential
+- Moving Average Hamming
+- Moving Average Modified
+- Moving Average Multiple
+- Moving Average Ribbon
+- Moving Average Simple
+- Moving Average Triple
+- Moving Average Weighted
+- Moving average convergence divergence
+- MovingAvg Cross
+- MovingAvg2Line Cross
+- Multi-Time Period Charts
+- Net Volume
+- Net property/plant/equipment
+- On Balance Volume
+- Other COGS
+- Other cost of goods sold
+- Other exceptional charges
+- Other intangibles, net
+- Other investments
+- Parabolic SAR
+- Pivot Points High Low
+- Pivot Points Standard
+- Price Channel
+- Price Oscillator
+- Price Target
+- Price Volume Trend
+- Purchase of investments
+- Purchase/acquisition of business
+- Purchase/sale of business, net
+- Purchase/sale of investments, net
+- RCI Ribbon
+- RSI Divergence Indicator
+- Rank Correlation Index
+- Rate Of Change
+- Relative Strength Index
+- Relative Vigor Index
+- Relative Volatility Index
+- Relative Volume at Time
+- Research & development
+- Rob Booker - ADX Breakout
+- Rob Booker - Intraday Pivot Points
+- Rob Booker - Knoxville Divergence
+- Rob Booker - Missed Pivot Points
+- Rob Booker - Reversal
+- Rob Booker - Ziv Ghost Pivots
+- SMI Ergodic Indicator
+- SMI Ergodic Indicator/Oscillator
+- SMI Ergodic Oscillator
+- Sale/maturity of investments
+- Session Volume
+- Session Volume HD
+- Short term investments
+- Smoothed Moving Average
+- Standard Deviation
+- Standard Error
+- Standard Error Bands
+- Stochastic Momentum Index
+- Stochastic RSI
+- Sustainable growth rate
+- Technical Ratings
+- Time Weighted Average Price
+- Trading Sessions
+- Trend Strength Index
+- Triple EMA
+- True Strength Index
+- True Strength Indicator
+- Typical Price
+- Ultimate Oscillator
+- Up/Down Volume
+- VWAP Auto Anchored
+- Visible Average Price
+- Volatility Close-to-Close
+- Volatility Index
+- Volatility O-H-L-C
+- Volatility Stop
+- Volatility Zero Trend Close-to-Close
+- Volume Delta
+- Volume Oscillator
+- Volume Weighted Average Price
+- Volume Weighted Moving Average
+- Volume-weighted average price
+- Volume-weighted moving average
+- Vortex Indicator
+- Williams %R
+- Williams Alligator
+- Williams Fractal
+- Williams Fractals
+- Williams Percent Range
+- Williams percent range
+- Woodies CCI
+- Zig Zag
+

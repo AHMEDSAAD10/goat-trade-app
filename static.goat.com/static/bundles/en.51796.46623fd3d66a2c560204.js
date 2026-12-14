@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[28666,51796],{169560(e){e.exports=["Chart Snapshot"]},87238(e){e.exports=["Error"]},472129(e){e.exports=["Something went wrong"]}}]);

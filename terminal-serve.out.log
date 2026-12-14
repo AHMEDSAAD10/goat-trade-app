@@ -1,0 +1,22 @@
+serving C:\Users\Trading\Documents\Default Project\_captures\goat-app-mirror
+http://127.0.0.1:8088/chart/j3mUKCaZ/
+patched /static.goat.com/static/bundles/86444.18e5c6db757047d792bf.js -> openwall-paywall x1
+patched /static.goat.com/static/bundles/66286.3c6705775eb66579737c.js -> free-plan feature grants, limit:WATCHLIST_SYMBOLS, limit:INDICATORS_ON_CHART, limit:FUNDAMENTALS_ON_CHART, limit:MULTIPLE_CHARTS, limit:CHART_STORAGE, limit:HISTORICAL_BARS, limit:STUDY_ON_STUDY, limit:SERVER_SIDE_ALERTS, limit:SCREENER_SIMULTANEOUS_FILTERS, limit:SCREENER_SAVED_SCREEN_LIMIT, limit:STUDY_TEMPLATES, limit:SIMULTANEOUS_CONNECTIONS, limit:BACKEND_CONNECTIONS, limit:MULTICOLOR_FLAGGED_SYMBOLS, limit:CREATE_MORE_PORTFOLIOS, limit:OPTIONS_STRATEGIES_LIMIT, limit:PORTFOLIO_TRANSACTIONS, limit:PORTFOLIO_HOLDINGS, limit:NEWS_ALERTS, limit:SAVED_GOAT_SCRIPTS, limit:VIDEO_IDEAS_LENGTH, limit:SCREENER_INTERVALS
+patched /static.goat.com/static/bundles/97490.f361bf0281864fb750a6.js -> paywall-noop x1
+patched /static.goat.com/static/bundles/26958.2361e38c28ae6e3e17dc.js -> featurecheck-true x1
+patched /static.goat.com/static/bundles/29098.e14be9b816e96bff2204.js -> custom-interval-add x1, skip-screener-panel-restore
+patched /static.goat.com/static/bundles/50982.9cfc510385f7fe2a61e1.js -> paywall-noop x1
+patched /static.goat.com/static/bundles/48813.6849a7d3ec70cfb11c9d.js -> remove-symbols-deleted
+patched /static.goat.com/static/bundles/6846.32d5d5aa7037855f8563.js -> watchlist-hard-cap, multiflag-colors x1, flag-recents+unflag-deleted x2, clear-all-deleted
+patched /static.goat.com/static/bundles/symbol-list-service.5b19c33c6b572cafc720.js -> multiple-watchlists, paywall-noop x1, featurecheck-true x1
+patched /static.goat.com/static/bundles/end-of-series-banner.cc4a1a857c33e27b0d67.js -> end-of-series-banner-hidden, end-of-series-banner-dom-hidden
+patched /static.goat.com/static/bundles/19433.0c9ef7b9865459ce2710.js -> featurecheck-true x1
+patched /static.goat.com/static/bundles/11651.93788ccd61f3c04f0ee3.js -> multiple-watchlists
+patched /static.goat.com/static/bundles/58681.669e889b63e8f2cc5314.js -> watchlist-row-unlock
+patched /static.goat.com/static/bundles/watchlist-widget.4afdb90551df1fa1042e.js -> panel-lists-colored
+patched /static.goat.com/static/bundles/57047.6cca173588ed49fb2e5a.js -> free-plan feature grants, limit:WATCHLIST_SYMBOLS, limit:INDICATORS_ON_CHART, limit:FUNDAMENTALS_ON_CHART, limit:MULTIPLE_CHARTS, limit:CHART_STORAGE, limit:HISTORICAL_BARS, limit:STUDY_ON_STUDY, limit:SERVER_SIDE_ALERTS, limit:SCREENER_SIMULTANEOUS_FILTERS, limit:SCREENER_SAVED_SCREEN_LIMIT, limit:STUDY_TEMPLATES, limit:SIMULTANEOUS_CONNECTIONS, limit:BACKEND_CONNECTIONS, limit:MULTICOLOR_FLAGGED_SYMBOLS, limit:CREATE_MORE_PORTFOLIOS, limit:OPTIONS_STRATEGIES_LIMIT, limit:PORTFOLIO_TRANSACTIONS, limit:PORTFOLIO_HOLDINGS, limit:NEWS_ALERTS, limit:SAVED_GOAT_SCRIPTS, limit:VIDEO_IDEAS_LENGTH, limit:SCREENER_INTERVALS
+patched /static.goat.com/static/bundles/42464.0456746c0e3a250cfe43.js -> multiple-watchlists
+patched /static.goat.com/static/bundles/31312.468667d0cff1e00b45f1.js -> symbol-search-proxy
+patched /static.goat.com/static/bundles/11542.b8fa37754643c626d0e1.js -> paywall-noop x1
+patched /static.goat.com/static/bundles/chart-events-service.788f9a98829b3a0d29ec.js -> chart-events-url-base
+patched /static.goat.com/static/bundles/alerts-external-services.19711568d5fcb73538b1.js -> paywall-noop x1, featurecheck-true x1, custom-interval-add x1

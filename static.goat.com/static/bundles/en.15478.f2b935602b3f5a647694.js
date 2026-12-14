@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[15478],{434523(e){e.exports=["Analyze markets in Goat Desktop"]},874664(e){e.exports=["Upgrade your plan and discover the full power of Goat Desktop — your dedicated trading workspace. Link symbols across tabs, view charts in multiple windows with synced crosshairs for faster analysis, and more."]}}]);

@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[99095],{999095(e){e.exports=["Skip to main content"]}}]);

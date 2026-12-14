@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[84851],{84851(e){e.exports=["See all economic events"]}}]);

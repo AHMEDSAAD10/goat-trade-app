@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[49501],{349501(e){e.exports=["Click here to learn more"]}}]);

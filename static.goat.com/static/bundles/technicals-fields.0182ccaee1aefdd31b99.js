@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[17683],{908392(e,n,m){m.r(n),m.d(n,{requiredRecommendColumns:()=>c});const c=["Recommend.Other","Recommend.All","Recommend.MA"]}}]);

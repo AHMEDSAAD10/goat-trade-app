@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[20580],{620580(e){e.exports=["Latest updates"]}}]);

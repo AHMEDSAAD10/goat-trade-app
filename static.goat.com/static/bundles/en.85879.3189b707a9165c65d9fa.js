@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[85879],{985879(e){e.exports=["{plotsCount} more value","{plotsCount} more values"]}}]);

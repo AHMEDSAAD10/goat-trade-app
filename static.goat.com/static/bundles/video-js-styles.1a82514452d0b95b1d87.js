@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[2859],{784125(){}}]);

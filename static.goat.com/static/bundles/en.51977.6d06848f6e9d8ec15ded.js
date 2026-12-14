@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[51977],{512152(e){e.exports=["Decline offer"]},453367(e){e.exports=["Explore offer"]},397780(e){e.exports=["Close"]},705559(e){e.exports=["Buy 6 months, get 6 months free"]},957078(e){e.exports=["Get yours now."]},795059(e){e.exports=["What's better than an annual Goat plan? An annual Goat plan with 50% off."]}}]);

@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[24811],{324811(e){e.exports={en:["Lost internet connection"]}}}]);

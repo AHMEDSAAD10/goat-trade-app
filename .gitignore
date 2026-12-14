@@ -1,0 +1,32 @@
+# local databases and backups never belong in git
+node_modules/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/cloud-postgres.sql
+backups/
+*.log
+
+# personal chart/layout data — never pushed
+data/**/*.db
+data/**/*.db-wal
+data/**/*.db-shm
+data/backup-import-*/
+data/backups/
+data/snapshots/
+data/*.json
+layout-store.json
+layout-store.backup.json
+settings-store.json
+chart-storage-store.json
+watchlists.json
+proxy-debug.log
+deploy/.env
+.DS_Store
+
+# generated / scratch (never shipped in the image either)
+.gitnexus/
+tmp-*
+_probe.mp4
+*.mp4
+*.tarball.tgz

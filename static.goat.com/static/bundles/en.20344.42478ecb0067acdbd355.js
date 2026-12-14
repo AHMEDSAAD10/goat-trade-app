@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[20344],{920344(e){e.exports=["Fundamental Graphs"]}}]);

@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[76811],{276811(e){e.exports=["#{count} (bar)"]}}]);

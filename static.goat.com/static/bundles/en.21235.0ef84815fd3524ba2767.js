@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[21235],{923242(e){e.exports=["Upload photo"]},361958(e){e.exports=["Delete photo"]}}]);

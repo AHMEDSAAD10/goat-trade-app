@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[48031],{921666(e){e.exports=["Color"]},901728(e){e.exports=["change {title} color"]}}]);

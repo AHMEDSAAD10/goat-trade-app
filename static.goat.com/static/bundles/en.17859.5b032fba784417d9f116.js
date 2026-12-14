@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[17859],{517859(i){i.exports=["Visit Goat — financial charting platform and trading community"]}}]);

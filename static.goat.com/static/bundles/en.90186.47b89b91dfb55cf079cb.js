@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[90186],{575353(e){e.exports=["Goat Editor"]},988214(e){e.exports=["Close Goat Editor"]},710957(e){e.exports=["Open Goat Editor"]}}]);

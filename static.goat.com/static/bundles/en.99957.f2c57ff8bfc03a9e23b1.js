@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[99957],{599957(e){e.exports=["See on Supercharts"]}}]);

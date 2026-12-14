@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[55118],{155118(a){a.exports=["Download raw data as .csv"]}}]);

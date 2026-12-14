@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[3107],{103107(e){e.exports=["Next time you can use {shortcut} for quick paste"]}}]);

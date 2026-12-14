@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[98018],{704068(e){e.exports=["Ad blocker detected"]},433854(e){e.exports=["Upgrade to go ad-free"]},85898(e){e.exports=["You're currently using our free, ad-supported Goat plan. To keep using Goat, you'll need to allow ads on our website. Alternatively, you can upgrade to one of our ad-free plans."]}}]);

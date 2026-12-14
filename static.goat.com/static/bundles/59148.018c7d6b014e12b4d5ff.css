@@ -1,0 +1,1 @@
+.goat-list-plain{line-height:1.8;list-style-position:inside}ul.goat-list-plain{list-style:none}ul.goat-list-plain li{padding-inline-start:1.3em;position:relative}ul.goat-list-plain li:before{content:"\2022";display:block;inset-inline-start:0;position:absolute}ul.goat-sub-list{margin-top:12px}

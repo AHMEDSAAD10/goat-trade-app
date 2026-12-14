@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[72732],{372732(e){e.exports=["Loading"]}}]);

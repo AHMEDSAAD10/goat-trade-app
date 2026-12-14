@@ -1,0 +1,15 @@
+(node:10116) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+node:_http_server:422
+    throw new ERR_HTTP_HEADERS_SENT('write');
+          ^
+
+Error [ERR_HTTP_HEADERS_SENT]: Cannot write headers after they are sent to the client
+    at ServerResponse.writeHead (node:_http_server:422:11)
+    at send (C:\Users\Trading\Documents\Default Project\_captures\goat-app-mirror\serve.js:67:7)
+    at Server.<anonymous> (C:\Users\Trading\Documents\Default Project\_captures\goat-app-mirror\serve.js:732:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  code: 'ERR_HTTP_HEADERS_SENT'
+}
+
+Node.js v26.13.0

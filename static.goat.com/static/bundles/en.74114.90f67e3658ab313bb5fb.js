@@ -1,0 +1,1 @@
+(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[74114],{974114(e){e.exports=["Do you really want to delete Chart Template '{name}' ?"]}}]);

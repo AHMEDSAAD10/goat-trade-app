@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkgoat=self.webpackChunkgoat||[]).push([[54160],{590499(e,i,n){n.d(i,{GOAT_PRODUCT_ID:()=>_,GOAT_SPLIT_PANEL_ID:()=>P});const P="goat",_="goat"},193506(e,i,n){n.d(i,{showGoatDialog:()=>I});var P=n(948235),_=n(590499),s=n(236393);function I(e){return(0,P.service)(s.PAGE_LAYOUT_SERVICE).showSidePanel(_.GOAT_SPLIT_PANEL_ID,e)}}}]);
