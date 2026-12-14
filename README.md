@@ -22,3 +22,8 @@ Asset and service hosts follow the same rule (`static.goat.com`,
 
 Real English and market terms that merely contain those letters are left alone,
 for example *Philippines*, *choppiness index*, *alpine* and *opine*.
+
+## license
+
+Proprietary, all rights reserved. Copyright (c) 2026 Ahmed Saad (AHMEDSAAD10).
+See [LICENSE](LICENSE).
